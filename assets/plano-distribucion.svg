@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#252a31" stroke-width="1"/></pattern></defs>
+<rect width="900" height="700" fill="#0c0e11"/><rect x="35" y="35" width="830" height="630" rx="12" fill="url(#grid)" stroke="#3c424b" stroke-width="2"/>
+<text x="65" y="80" fill="#c9ced5" font-family="Arial" font-size="20" letter-spacing="4">DISTRICT · PLANTA CONCEPTUAL</text>
+<!-- store boundary 5x5 -->
+<rect x="180" y="130" width="500" height="500" fill="#171b20" stroke="#e2e5e9" stroke-width="9"/>
+<!-- perimeter merchandising -->
+<rect x="195" y="145" width="470" height="62" fill="#303640" stroke="#aeb5bf" stroke-width="2"/>
+<text x="430" y="183" text-anchor="middle" fill="#fff" font-family="Arial" font-size="20" font-weight="bold">EXHIBICIÓN DE ROPA</text>
+<rect x="195" y="220" width="75" height="285" fill="#303640" stroke="#aeb5bf" stroke-width="2"/>
+<text x="232" y="360" text-anchor="middle" fill="#fff" font-family="Arial" font-size="17" transform="rotate(-90 232 360)">ROPA / PERCHEROS</text>
+<rect x="590" y="220" width="75" height="285" fill="#303640" stroke="#aeb5bf" stroke-width="2"/>
+<text x="628" y="360" text-anchor="middle" fill="#fff" font-family="Arial" font-size="17" transform="rotate(90 628 360)">CALZADO / REPISAS</text>
+<!-- middle tables -->
+<rect x="310" y="260" width="245" height="72" rx="4" fill="#555d68" stroke="#d9dde2" stroke-width="2"/>
+<text x="432" y="303" text-anchor="middle" fill="#fff" font-family="Arial" font-size="19">MESA CENTRAL</text>
+<rect x="330" y="360" width="205" height="60" rx="4" fill="#343b44" stroke="#aeb5bf" stroke-width="2"/>
+<text x="432" y="397" text-anchor="middle" fill="#fff" font-family="Arial" font-size="17">NOVEDADES</text>
+<!-- back rooms -->
+<rect x="195" y="520" width="145" height="95" fill="#252b33" stroke="#d3d8df" stroke-width="2"/>
+<text x="267" y="558" text-anchor="middle" fill="#fff" font-family="Arial" font-size="16">PROBADOR</text><text x="267" y="580" text-anchor="middle" fill="#aeb5bf" font-family="Arial" font-size="13">+ espejo</text>
+<rect x="350" y="520" width="125" height="95" fill="#252b33" stroke="#d3d8df" stroke-width="2"/>
+<text x="412" y="558" text-anchor="middle" fill="#fff" font-family="Arial" font-size="16">ALMACÉN</text><text x="412" y="580" text-anchor="middle" fill="#aeb5bf" font-family="Arial" font-size="13">stock</text>
+<rect x="485" y="520" width="180" height="95" fill="#3b424c" stroke="#d3d8df" stroke-width="2"/>
+<text x="575" y="558" text-anchor="middle" fill="#fff" font-family="Arial" font-size="17">CAJA</text><text x="575" y="580" text-anchor="middle" fill="#aeb5bf" font-family="Arial" font-size="13">atención / cobro</text>
+<!-- entrance -->
+<rect x="385" y="618" width="105" height="18" fill="#0c0e11"/>
+<path d="M385 630 A52 52 0 0 1 437 578 M490 630 A52 52 0 0 0 438 578" fill="none" stroke="#cbd1d8" stroke-width="3"/>
+<text x="437" y="660" text-anchor="middle" fill="#fff" font-family="Arial" font-size="18" font-weight="bold">ENTRADA PRINCIPAL</text>
+<!-- dimensions -->
+<path d="M180 110V95 M680 110V95 M180 102H680" stroke="#cbd1d8" stroke-width="2"/><text x="430" y="92" text-anchor="middle" fill="#fff" font-family="Arial" font-size="18">5.00 m aprox.</text>
+<path d="M155 130H140 M155 630H140 M148 130V630" stroke="#cbd1d8" stroke-width="2"/><text x="125" y="380" text-anchor="middle" fill="#fff" font-family="Arial" font-size="18" transform="rotate(-90 125 380)">5.00 m aprox.</text>
+</svg>

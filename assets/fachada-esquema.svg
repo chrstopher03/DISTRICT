@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#0d0f12"/><text x="55" y="55" fill="#cbd0d7" font-family="Arial" font-size="20" letter-spacing="4">DISTRICT · FACHADA REFERENCIAL</text>
+<rect x="100" y="115" width="700" height="330" fill="#171a1f" stroke="#818994" stroke-width="4"/>
+<rect x="100" y="115" width="700" height="100" fill="#090a0c" stroke="#aeb5bf" stroke-width="3"/>
+<text x="450" y="180" fill="#e8eaed" font-family="Arial" font-size="48" font-weight="bold" letter-spacing="9" text-anchor="middle">DISTRICT</text>
+<rect x="130" y="230" width="640" height="190" fill="#11161b" stroke="#aeb5bf" stroke-width="3"/>
+<g stroke="#9ca4ae" stroke-width="5" fill="#202831"><rect x="150" y="245" width="185" height="160"/><rect x="357" y="245" width="185" height="160"/><rect x="564" y="245" width="185" height="160"/></g>
+<path d="M450 245V405" stroke="#aeb5bf" stroke-width="5"/>
+<rect x="410" y="315" width="80" height="90" fill="#303944" stroke="#cbd0d7" stroke-width="3"/>
+<path d="M100 445H800" stroke="#d8dce1" stroke-width="5"/>
+<text x="450" y="485" text-anchor="middle" fill="#aeb5bf" font-family="Arial" font-size="16">Rótulo iluminado · vitrina de vidrio · acceso central</text>
+</svg>
