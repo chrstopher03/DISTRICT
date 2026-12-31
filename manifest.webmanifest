@@ -4,7 +4,7 @@
   "short_name": "DISTRICT",
   "description": "Proyecto empresarial y presentación de la marca DISTRICT en Somoto, Nicaragua.",
   "lang": "es-NI",
-  "start_url": "./DISTRICT_Presentacion_Empresarial.html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",

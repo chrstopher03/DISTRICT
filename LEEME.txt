@@ -1,0 +1,7 @@
+DISTRICT — sitio web actualizado
+
+1. Sube todos los archivos y carpetas manteniendo esta estructura al mismo hosting.
+2. Abre index.html desde HTTPS para que funcione la instalación PWA.
+3. Las tres imágenes de la tienda están en images/.
+4. El manifest conserva las rutas icons/icon-192.png e icons/icon-512.png; coloca ahí los iconos finales de tu marca para que aparezcan al instalar.
+5. Las imágenes son visualizaciones conceptuales, no fotografías de un local real ni planos técnicos.
