@@ -1,4 +1,4 @@
-const CACHE='district-v2027-crown-app-icon';
+const CACHE='district-v2027-competition-inspiration';
 const FILES=['./','./index.html','./DISTRICT_Presentacion_Empresarial.html','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./assets/fachada-district.jpg','./assets/interior-principal.jpg','./assets/interior-caja.jpg','./assets/plano-distribucion.svg','./assets/fachada-esquema.svg'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim()))});
